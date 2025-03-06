@@ -2,6 +2,8 @@
 
 **Group Members: Xie Jingtian, Li Yixuan**
 
+🌍 [🇺🇸 English](https://github.com/Moyuin-aka/LibrarySystem_HNU_InformationSecurity2024_2401/wiki/Home) | [🇨🇳 中文](https://github.com/Moyuin-aka/LibrarySystem_HNU_InformationSecurity2024_2401/wiki/Home_zh-CN)
+
 # Notes:
 
 **This project has two versions.**
